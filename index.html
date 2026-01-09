@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Feedback System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Student Feedback Form</h2>
+
+    <input type="number" id="student_id" placeholder="Student ID">
+    <input type="number" id="rating" placeholder="Rating (1-5)">
+    <textarea id="comments" placeholder="Enter feedback"></textarea>
+
+    <button onclick="submitFeedback()">Submit Feedback</button>
+
+    <h3>All Feedback</h3>
+    <div id="feedbackList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
